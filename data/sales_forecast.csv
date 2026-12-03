@@ -1,0 +1,8 @@
+date,store_id,item_id,predicted_sales
+2024-01-01,store_5,item_23,10.98
+2024-01-02,store_5,item_23,12.83
+2024-01-03,store_5,item_23,13.29
+2024-01-04,store_5,item_23,11.61
+2024-01-05,store_5,item_23,10.14
+2024-01-06,store_5,item_23,8.75
+2024-01-07,store_5,item_23,9.08
